@@ -42,8 +42,6 @@ TypeScript · JavaScript · HTML / CSS · Microsoft Graph · Firebase · GitHub 
 
 必要な機能を、必要な構造で。実用性を優先し、プライバシーとセキュリティを設計の段階から考える。継続して使い、改善し続けられるソフトウェアを目指しています。
 
----
-
 ## Personal Note
 
 WIZ*ONE at heart.\
